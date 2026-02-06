@@ -1,0 +1,13 @@
+{
+  "name": "Colombian Peso Coin",
+  "symbol": "COPC",
+  "description": "Stablecoin respaldada 1:1 por pesos colombianos (COP) en la red Solana.",
+  "image": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/So11111111111111111111111111111111111111112/logo.png",
+  "external_url": "https://copc.finance",
+  "attributes": [
+    { "trait_type": "Network", "value": "Solana Devnet" },
+    { "trait_type": "Type", "value": "Stablecoin" },
+    { "trait_type": "Peg", "value": "COP" }
+  ]
+}
+
